@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Olcay Karahasan 👋
 
-<!--
-**Oldzhay34/Oldzhay34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student with a focus on Java, backend development and web technologies.
 
-Here are some ideas to get you started:
+### 💻 Technical Skills
+- Java, C, C#
+- Spring Boot, REST API
+- HTML, CSS, JavaScript
+- MySQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Projects
+- **ShopBridge** – Java-based e-commerce application (OOP, SOLID, Design Patterns)
+- **Otoport** – Second-hand car filtering and communication platform
+
+### 🎯 Career Goal
+Seeking a Summer Software Development Internship focused on backend development.
