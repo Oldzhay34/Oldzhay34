@@ -24,7 +24,7 @@ Search & Caching: Elasticsearch, Redis
 
 Cloud Computing: MiniIO
 
-Databases: PostgreSQL, MySQL (Focusing on query optimization and dynamic traffic management)
+Databases: PostgreSQL, MySQL, H2 (Focusing on query optimization dynamic traffic management, and data security)
 
 DevOps & Cloud Native (Actively Learning & Applying)
 Containerization: Docker
