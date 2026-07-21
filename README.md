@@ -16,7 +16,7 @@ Technical Arsenal
 Backend & Core Infrastructure
 Languages: Java, C#, Python, C, C++
 
-Frameworks: Spring Boot, REST APIs
+Frameworks: Spring Boot, REST APIs, API Gateway
 
 Message Brokers & Event Streaming: Kafka, RabbitMQ
 
