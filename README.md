@@ -22,6 +22,8 @@ Message Brokers & Event Streaming: Kafka, RabbitMQ
 
 Search & Caching: Elasticsearch, Redis
 
+Cloud Computing: MiniIO
+
 Databases: PostgreSQL, MySQL (Focusing on query optimization and dynamic traffic management)
 
 DevOps & Cloud Native (Actively Learning & Applying)
